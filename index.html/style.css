@@ -1,0 +1,90 @@
+@charset "utf-8";
+/* --- CONFIGURACIÓN GENERAL --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff; /* Fondo general de la página web en blanco */
+    color: #333;
+}
+
+/* --- ESTILOS DE TÍTULOS Y SUBTÍTULOS --- */
+
+/* Título principal en el Jumbotron */
+.main-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #000F8C; /* Azul marino oscuro elegante que combina con mariscos */
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+}
+
+/* Subtítulo del Jumbotron */
+.subtitle-custom {
+    font-size: 1.4rem;
+    font-weight: 400;
+    font-style: italic;
+    color: #134074;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+}
+
+/* Título de la sección de sucursales */
+.section-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #0d47a1; /* Azul marino */
+    text-transform: uppercase;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+/* Línea decorativa debajo del título de sección */
+.section-title::after {
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 4px;
+    background-color: #ff6f00; /* Naranja/Dorado contrastante */
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Nombre de cada sucursal (Subtítulo en las tarjetas) */
+.branch-name {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1565c0;
+}
+
+/* --- JUMBRON PERSONALIZADO CON DIFUMINADO HACIA BLANCO --- */
+.jumbotron-custom {
+    min-height: 500px;
+    /* Gradiente que va desde transparente arriba hasta blanco (#ffffff) al 100% abajo */
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0) 65%, rgba(255, 255, 255, 1) 100%), 
+                url('Gemini_Generated_Image_ib73gpib73gpib73.png') no-repeat center center;
+    background-size: cover;
+}
+
+/* --- ESTILIZACIÓN DE HIPERVÍNCULOS / BOTONES --- */
+.card-body .btn {
+    font-weight: 500;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+/* Efectos hover para interacción del usuario */
+.card-body .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.card {
+    transition: transform 0.3s ease;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0 !important;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1) !important;
+}
